@@ -27,7 +27,7 @@ The project demonstrates the integration of computer vision with game developmen
 
 ```text
 .
-├── final.py                  # Main game program
+├── video game.py                  # Main game program
 ├── hand_landmarker.task      # MediaPipe Hand Landmarker model
 └── README.md
 ```
@@ -42,14 +42,14 @@ The project demonstrates the integration of computer vision with game developmen
 pip install opencv-python mediapipe pygame
 ```
 
-3. Download the MediaPipe Hand Landmarker model (`hand_landmarker.task`) and place it in the project directory alongside `final.py`.
+3. Download the MediaPipe Hand Landmarker model (`hand_landmarker.task`) and place it in the project directory alongside `video game.py`.
 
 ## Running the Project
 
 Execute the following command from the project directory:
 
 ```bash
-python final.py
+python video game.py
 ```
 
 Two windows will appear:
