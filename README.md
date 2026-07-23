@@ -1,5 +1,5 @@
 # SoC'26
-# Gesture Controlled Snake Game
+# Gesture Controlled Video Game
 
 ## Project Overview
 
